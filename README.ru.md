@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Баннер AstraGram" width="100%"></p>
 
-<p align="center">🌐 [English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [简体中文](README.zh-CN.md)</p>
+<p align="center">🌐 <a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
 <h1 align="center">AstraGram</h1>
 
