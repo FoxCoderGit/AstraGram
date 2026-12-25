@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="AstraGram banner" width="100%"></p>
 
+<p align="center">🌐 [English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [简体中文](README.zh-CN.md)</p>
+
 <h1 align="center">AstraGram</h1>
 
 <p align="center"><strong>Unofficial Telegram client for Android with Python plugins, yt-dlp video downloads and signed in-app updates.</strong></p>
